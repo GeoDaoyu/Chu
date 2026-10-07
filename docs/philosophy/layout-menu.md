@@ -37,7 +37,7 @@ export default function BasicLayout() {
 
 ## 菜单
 
-没有了Umi的loyout，菜单配置也就不再生效。
+没有了Umi的layout，菜单配置也就不再生效。
 
 幸好Umi提供了一些方式可以获取到routes配置和location。所以在Chu中简单的实现自己的菜单。Chu在设计菜单参数时也尽量参考Umi的[配置](https://umijs.org/docs/max/layout-menu)，避免了开发者的学习成本。
 

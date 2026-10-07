@@ -14,4 +14,4 @@ ArcGIS的服务，使用官方函数[fromArcGISServerUrl](https://developers.arc
 
 ## 图层列表
 
-默认都展示在图层列表；无须展示的，请设置`listMode：'hide'`。
+默认都展示在图层列表；无须展示的，请设置`listMode: 'hide'`。

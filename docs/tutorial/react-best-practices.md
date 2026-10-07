@@ -65,7 +65,7 @@ export default ({ setGeometry, view }) => {
   const clear = () => {
     layer.current.removeAll();
   };
-  const onSkethchComplete = useEffectEvent((geometry) => {
+  const onSketchComplete = useEffectEvent((geometry) => {
     setGeometry(geometry);
   });
 
@@ -79,7 +79,7 @@ export default ({ setGeometry, view }) => {
     });
     sketchViewModel.current.on('create', (event) => {
       if (e.state === 'complete') {
-        onSkethchComplete(event.graphic.geometry);
+        onSketchComplete(event.graphic.geometry);
       }
     });
     return () => {

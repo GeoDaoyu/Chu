@@ -56,7 +56,7 @@ Chu
 ├── src
 │   ├── .umi
 │   ├── .umi-production
-│   ├── layoujs
+│   ├── layouts
 │   │   ├── BasicLayout.jsx
 │   │   ├── index.less
 │   ├── models
