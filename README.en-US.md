@@ -15,6 +15,10 @@ English | [简体中文](./README.zh-CN.md)
 
 Chu (pronounced /dʒiʊ/ ) is a modern WebGIS framework. Built with Monorepo architecture, the application is based on [Umi](https://umijs.org/), the component library is built with [dumi](https://d.umijs.org/), and the map engine uses [ArcGIS](https://developers.arcgis.com/javascript/latest/). Designed to help developers quickly build enterprise-level GIS applications.
 
+<p align="center">
+  <img src="./docs/assets/screenshot-home.png" alt="Chu Home" />
+</p>
+
 ## 🌟 Core Features
 
 🌏 Enterprise-grade Frontend Application Framework

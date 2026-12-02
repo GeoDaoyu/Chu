@@ -15,6 +15,10 @@
 
 Chu，中文发音为「啾」，是一个现代的WebGIS框架。总体使用Monorepo 架构构建，应用基于 [Umi](https://umijs.org/) 搭建，组件库基于 [dumi](https://d.umijs.org/) 搭建，地图引擎采用 [ArcGIS](https://developers.arcgis.com/javascript/latest/) 。旨在帮助开发者快速地搭建企业级GIS应用。
 
+<p align="center">
+  <img src="./docs/assets/screenshot-home.png" alt="Chu 首页" />
+</p>
+
 ## 🌟 核心特性
 
 🌏 企业级前端应用框架
