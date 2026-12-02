@@ -189,6 +189,12 @@ importers:
 
   packages/widgets:
     dependencies:
+      '@arcgis/core':
+        specifier: ^5.2.11
+        version: 5.2.11(dayjs@1.11.21)
+      '@arcgis/map-components':
+        specifier: ^5.2.11
+        version: 5.2.11(@arcgis/core@5.2.11(dayjs@1.11.21))(@esri/calcite-components@5.2.2(dayjs@1.11.21)(luxon@3.7.2))
       '@chu/lib':
         specifier: workspace:*
         version: link:../lib

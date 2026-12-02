@@ -20,6 +20,8 @@
     "prepublishOnly": "father doctor && npm run build"
   },
   "peerDependencies": {
+    "@arcgis/core": "^5.2.11",
+    "@arcgis/map-components": "^5.2.11",
     "@umijs/max": "^4.7.43",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
