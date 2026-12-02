@@ -14,7 +14,7 @@
   "scripts": {},
   "dependencies": {
     "@chu/lib": "workspace:*",
-    "zustand": "^5.0.4"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {}
 }

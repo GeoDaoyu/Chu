@@ -20,7 +20,7 @@
     "prepublishOnly": "father doctor && npm run build"
   },
   "peerDependencies": {
-    "@umijs/max": "^4.4.4",
+    "@umijs/max": "^4.7.43",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
   },
@@ -32,7 +32,7 @@
     "react-dnd-html5-backend": "^16.0.1"
   },
   "devDependencies": {
-    "father": "^4.1.0"
+    "father": "^4.6.44"
   },
   "publishConfig": {
     "access": "public"

@@ -4,7 +4,7 @@ export default defineConfig({
   entry: ['src/index.js'],
   outDir: 'dist',
   format: 'cjs',
-  target: 'node20.18',
+  target: 'node22.12',
   bundle: true,
   minify: true,
   external: [],

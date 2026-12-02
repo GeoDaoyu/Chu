@@ -8,3 +8,11 @@ allowBuilds:
   core-js-pure: true
   es5-ext: true
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@arcgis/common-components@5.2.11'
+  - '@arcgis/core@5.2.11'
+  - '@arcgis/lumina-toolkit@5.2.11'
+  - '@arcgis/lumina@5.2.11'
+  - '@arcgis/map-components@5.2.11'
+  - '@arcgis/toolkit@5.2.11'
+  - cpx2@9.1.1
