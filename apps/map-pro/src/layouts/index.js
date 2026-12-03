@@ -20,7 +20,7 @@ export default function BasicLayout() {
     <Layout>
       <Header className={styles.header}>
         <Space size="large">
-          <Title>{window.appcfg.title || defaultTitle}</Title>
+          <Title className={styles.title}>{window.appcfg.title || defaultTitle}</Title>
           <Flex gap="small">
             <Button type="primary">外链一</Button>
             <Button type="primary">外链二</Button>
