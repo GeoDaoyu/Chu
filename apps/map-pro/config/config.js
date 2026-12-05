@@ -14,6 +14,7 @@ export default defineConfig({
   initialState: {},
   request: {},
   routes,
+  plugins: ['../../plugins/bootScreen.cjs'],
   mfsu: false,
   npmClient: 'pnpm',
   jsMinifier: 'terser',

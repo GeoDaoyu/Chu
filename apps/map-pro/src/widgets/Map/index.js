@@ -1,14 +1,20 @@
 import esriConfig from '@arcgis/core/config.js';
-import useViewStore from '@chu/store/useViewStore';
-import SceneView from '@arcgis/core/views/SceneView';
+import { watch } from '@arcgis/core/core/reactiveUtils.js';
 import Map from '@arcgis/core/Map';
+import SceneView from '@arcgis/core/views/SceneView';
+import useViewStore from '@chu/store/useViewStore';
 import { useEffect, useRef } from 'react';
 import styles from './index.less';
 
 esriConfig.assetsPath = './assets';
 
+// 底图是外网资源，拉不到时 view.when() 既不 resolve 也不 reject，
+// readyState 会先在 loading 停着，再转成 map-content-error。这里给个兜底时间。
+const BOOT_TIMEOUT = 15 * 1000;
+
 const MapComponent = () => {
   const initializeView = useViewStore((state) => state.initialize);
+  const setBootStatus = useViewStore((state) => state.setBootStatus);
   const ref = useRef();
 
   useEffect(() => {
@@ -28,10 +34,48 @@ const MapComponent = () => {
     // binding view for map-components
     ref.current.view = view;
 
-    view.when(() => {
-      initializeView(view);
-    });
-  }, [initializeView]);
+    // 先挂 view，应用壳不再等底图加载成功
+    initializeView(view);
+
+    // 底图图层全挂时 view 依然会 ready（ArcGIS 留个灰底），单独看一眼，
+    // 失败也把提示挂出来，免得用户以为是页面坏了（#78）
+    const basemapUnavailable = () => {
+      const baseLayers = view.map?.basemap?.baseLayers;
+      if (!baseLayers?.length) return true;
+      return baseLayers.every((layer) => layer.loadStatus === 'failed');
+    };
+
+    const report = (next) => {
+      const { bootStatus } = useViewStore.getState();
+      // 已经出过图了，就别因为后续 ready 周期又把 loading 盖回来
+      if (bootStatus === 'ready' || bootStatus === next) return;
+      setBootStatus(next);
+    };
+
+    const handle = watch(
+      () => view.readyState,
+      (state) => {
+        if (state === 'ready') {
+          report(basemapUnavailable() ? 'failed' : 'ready');
+        } else if (state === 'map-content-error' || state === 'rendering-error') {
+          report('failed');
+        } else {
+          report('basemap');
+        }
+      },
+      { initial: true },
+    );
+
+    const timeout = window.setTimeout(() => {
+      if (useViewStore.getState().bootStatus !== 'ready') report('failed');
+    }, BOOT_TIMEOUT);
+
+    return () => {
+      window.clearTimeout(timeout);
+      handle.remove();
+      if (!view.destroyed) view.destroy();
+    };
+  }, [initializeView, setBootStatus]);
 
   return <div id="view" ref={ref} className={styles.container} />;
 };

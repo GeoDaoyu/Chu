@@ -1,4 +1,5 @@
 import useViewStore from '@chu/store/useViewStore';
+import LoadingScreen from '@chu/ui/LoadingScreen';
 import { Layout } from 'antd';
 import { Outlet } from 'umi';
 import RouteMenu from '@/components/RouteMenu';
@@ -12,6 +13,7 @@ const { Content } = Layout;
 
 export default function BasicLayout() {
   const view = useViewStore((state) => state.view);
+  const bootStatus = useViewStore((state) => state.bootStatus);
 
   return (
     <Layout>
@@ -26,6 +28,7 @@ export default function BasicLayout() {
           <div className={styles.basemap}>
             <BasemapToggle nextBasemap="streets-3d" />
           </div>
+          <LoadingScreen status={bootStatus} />
         </div>
       </Content>
     </Layout>

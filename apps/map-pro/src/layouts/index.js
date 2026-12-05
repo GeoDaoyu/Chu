@@ -4,6 +4,7 @@ import Map from '@/widgets/Map';
 import { MinusOutlined, PlusOutlined } from '@ant-design/icons';
 import ZoomVM from '@arcgis/core/widgets/Zoom/ZoomViewModel.js';
 import useViewStore from '@chu/store/useViewStore';
+import LoadingScreen from '@chu/ui/LoadingScreen';
 import Toolbar from '@chu/ui/Toolbar';
 import { Button, Flex, Layout, Space, Typography } from 'antd';
 import { Outlet } from 'umi';
@@ -15,6 +16,7 @@ const defaultTitle = 'Chu';
 
 export default function BasicLayout() {
   const view = useViewStore((state) => state.view);
+  const bootStatus = useViewStore((state) => state.bootStatus);
 
   return (
     <Layout>
@@ -51,6 +53,7 @@ export default function BasicLayout() {
               },
             ]}
           />
+          <LoadingScreen status={bootStatus} />
         </div>
       </Content>
     </Layout>
