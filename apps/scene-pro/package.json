@@ -19,6 +19,7 @@
     "react-dom": ">=18.0.0"
   },
   "dependencies": {
+    "@chu/lib": "workspace:*",
     "@chu/store": "workspace:*",
     "@chu/ui": "workspace:*",
     "@chu/widgets": "workspace:*"

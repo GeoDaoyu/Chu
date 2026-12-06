@@ -21,6 +21,7 @@
   "type": "module",
   "scripts": {
     "build": "pnpm --filter ./apps/scene-pro build",
+    "build:prod": "pnpm --filter ./apps/scene-pro build:prod",
     "build:map": "pnpm --filter ./apps/map-pro build",
     "ci:eslint": "eslint -f json src -o ./.ci/eslint.json",
     "lint": "eslint . && stylelint --allow-empty-input \"**/*.{css,less,scss}\"",

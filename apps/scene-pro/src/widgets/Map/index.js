@@ -2,6 +2,7 @@ import esriConfig from '@arcgis/core/config.js';
 import { watch } from '@arcgis/core/core/reactiveUtils.js';
 import Map from '@arcgis/core/Map';
 import SceneView from '@arcgis/core/views/SceneView';
+import { createTianDiTuBasemap, isTianDiTuConfigured } from '@chu/lib';
 import useViewStore from '@chu/store/useViewStore';
 import useLayerTreeStore from '@chu/store/useLayerTreeStore';
 import { useEffect, useRef } from 'react';
@@ -22,7 +23,8 @@ const MapComponent = () => {
 
   useEffect(() => {
     const map = new Map({
-      basemap: 'topo-3d',
+      // 线上走天地图（key 白名单只放开了部署域名），本地开发回退 ArcGIS 底图
+      basemap: isTianDiTuConfigured() ? createTianDiTuBasemap() : 'topo-3d',
       ground: 'world-elevation',
     });
     const view = new SceneView({

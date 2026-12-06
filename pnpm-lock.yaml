@@ -105,6 +105,9 @@ importers:
 
   apps/map-pro:
     dependencies:
+      '@chu/lib':
+        specifier: workspace:*
+        version: link:../../packages/lib
       '@chu/store':
         specifier: workspace:*
         version: link:../../packages/store
@@ -123,6 +126,9 @@ importers:
 
   apps/scene-pro:
     dependencies:
+      '@chu/lib':
+        specifier: workspace:*
+        version: link:../../packages/lib
       '@chu/store':
         specifier: workspace:*
         version: link:../../packages/store
