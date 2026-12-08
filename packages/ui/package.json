@@ -30,5 +30,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "authors": []
+  "authors": [],
+  "dependencies": {
+    "clsx": "^2.1.1"
+  }
 }

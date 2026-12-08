@@ -13,6 +13,7 @@
 - [数据流](./philosophy/data-flow.md)
 - [请求](./philosophy/request.md)
 - [主题](./philosophy/theme.md)
+- [UI 组件样式](./philosophy/ui-styling.md)
 - [目录树设计与图层控制](./philosophy/layerTree-layerControl.md)
 - [重要时间节点](./philosophy/timing.md)
 

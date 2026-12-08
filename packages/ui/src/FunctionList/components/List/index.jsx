@@ -1,22 +1,23 @@
 import { RightOutlined } from '@ant-design/icons';
 import { Button, Listy } from 'antd';
-import styles from './index.less';
+import { clsx } from 'clsx';
+import classes from './index.less';
 
-const FunctionList = ({ dataSource, goTo }) => {
+const FunctionList = ({ dataSource, height, goTo, classNames }) => {
   return (
     <Listy
-      className={styles.list}
-      height="calc(100vh - 240px)"
+      className={clsx(classes.list, classNames?.list)}
+      height={height}
       virtual={false}
       items={dataSource}
       rowKey="key"
       itemRender={({ avatar, title, description, component }) => (
-        <div className={styles.item}>
-          <div className={styles.meta}>
-            <div className={styles.avatar}>{avatar}</div>
-            <div className={styles.content}>
-              <div className={styles.title}>{title}</div>
-              {description && <div className={styles.description}>{description}</div>}
+        <div className={clsx(classes.item, classNames?.item)}>
+          <div className={classes.meta}>
+            <div className={classes.avatar}>{avatar}</div>
+            <div className={classes.content}>
+              <div className={classes.title}>{title}</div>
+              {description && <div className={classes.description}>{description}</div>}
             </div>
           </div>
           <Button
