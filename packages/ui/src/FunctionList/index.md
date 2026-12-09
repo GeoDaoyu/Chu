@@ -3,7 +3,7 @@
 功能列表组件
 
 ```jsx
-import { FunctionList } from '@chu/ui';
+import FunctionList from '@chu/ui/FunctionList';
 import { DashboardOutlined, DatabaseOutlined, ExperimentOutlined } from '@ant-design/icons';
 
 const mediaLayerConfig = {
