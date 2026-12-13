@@ -123,4 +123,29 @@ const tileInfoWGS84 = new TileInfo({
   spatialReference: new SpatialReference({ wkid: 4490 }),
 });
 
+// 天地图墨卡托瓦片的 TileMatrix 编号同样是 1 ~ 18，且没有 0 级（请求 0 级只会返回空白图）。
+// ArcGIS 默认的 TileInfo.create() 从 0 级（1 张全球瓦片）开始，直接用会在 0 级拿到空白瓦片，
+// 18 级以上天地图也不存在。因此去掉默认 0 级、以 18 级为上限，并重新编号：
+// ArcGIS 的 level 0 对应天地图的 TILEMATRIX 1，与上面的 tileInfoWGS84 保持一致。
+const TIAN_DI_TU_MIN_LEVEL = 1;
+const TIAN_DI_TU_MAX_LEVEL = 18;
+
+export const tileInfoWebMercator = new TileInfo({
+  dpi: 96,
+  lods: TileInfo.create()
+    .lods.slice(TIAN_DI_TU_MIN_LEVEL, TIAN_DI_TU_MAX_LEVEL + 1)
+    .map(({ scale, resolution }, index) => ({
+      level: index,
+      levelValue: String(index + TIAN_DI_TU_MIN_LEVEL),
+      scale,
+      resolution,
+    })),
+  size: [256, 256],
+  origin: {
+    x: -20037508.342787,
+    y: 20037508.342787,
+  },
+  spatialReference: SpatialReference.WebMercator,
+});
+
 export default tileInfoWGS84;

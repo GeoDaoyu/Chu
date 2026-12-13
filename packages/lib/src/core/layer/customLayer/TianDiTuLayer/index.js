@@ -1,8 +1,7 @@
 import SpatialReference from '@arcgis/core/geometry/SpatialReference.js';
-import TileInfo from '@arcgis/core/layers/support/TileInfo.js';
 import WebTileLayer from '@arcgis/core/layers/WebTileLayer.js';
 import esriRequest from '@arcgis/core/request.js';
-import tileInfoWGS84 from '../tileInfo.js';
+import tileInfoWGS84, { tileInfoWebMercator } from '../tileInfo.js';
 import { filterMap, subDomains, TILE_SIZE, WKID_CGCS2000 } from './config.js';
 
 class TianDiTuLayer extends WebTileLayer {
@@ -19,7 +18,7 @@ class TianDiTuLayer extends WebTileLayer {
   setSpatialReference(url) {
     const [, tileMatrixSet] = url.split('/')[3].split('_');
     const isWebMercator = tileMatrixSet === 'w';
-    this.tileInfo = isWebMercator ? TileInfo.create() : tileInfoWGS84;
+    this.tileInfo = isWebMercator ? tileInfoWebMercator : tileInfoWGS84;
     this.spatialReference = isWebMercator
       ? SpatialReference.WebMercator
       : new SpatialReference({ wkid: WKID_CGCS2000 });
