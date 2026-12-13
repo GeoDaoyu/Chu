@@ -16,7 +16,9 @@
     "prepublishOnly": "father doctor && npm run build"
   },
   "peerDependencies": {
+    "@ant-design/icons": "^6.3.4",
     "@umijs/max": "^4.7.43",
+    "antd": "^6.7.2",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
   },

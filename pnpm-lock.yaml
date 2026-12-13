@@ -25,7 +25,7 @@ importers:
         version: 4.7.43(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.2.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(debug@4.4.3(supports-color@10.2.2))(dva@2.5.0-beta.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-less@6.0.0(postcss@8.5.34))(postcss-scss@4.0.9(postcss@8.5.34))(prettier@3.10.1)(rc-field-form@2.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.2)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(webpack@5.99.6(@swc/core@1.9.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.5.34))(yaml@2.9.1)
       antd:
         specifier: ^6.7.2
-        version: 6.7.2(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.7.2(date-fns@2.30.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       ramda:
         specifier: ^0.32.0
         version: 0.32.0
@@ -179,9 +179,15 @@ importers:
 
   packages/ui:
     dependencies:
+      '@ant-design/icons':
+        specifier: ^6.3.4
+        version: 6.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@umijs/max':
         specifier: ^4.7.43
         version: 4.7.43(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.2.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(debug@4.4.3(supports-color@10.2.2))(dva@2.5.0-beta.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-less@6.0.0(postcss@8.4.31))(postcss-scss@4.0.9(postcss@8.4.31))(prettier@3.10.1)(rc-field-form@2.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.2)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1))(supports-color@10.2.2)(type-fest@4.41.0)(typescript@5.4.2)(webpack@5.99.6(@swc/core@1.9.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.4.31))(yaml@2.9.1)
+      antd:
+        specifier: ^6.7.2
+        version: 6.7.2(date-fns@2.30.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -198,6 +204,9 @@ importers:
 
   packages/widgets:
     dependencies:
+      '@ant-design/icons':
+        specifier: ^6.3.4
+        version: 6.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@arcgis/core':
         specifier: ^5.2.11
         version: 5.2.11(dayjs@1.11.21)
@@ -216,6 +225,12 @@ importers:
       '@umijs/max':
         specifier: ^4.7.43
         version: 4.7.43(@babel/core@7.29.7(supports-color@10.2.2))(@types/node@26.2.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(debug@4.4.3(supports-color@10.2.2))(dva@2.5.0-beta.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(jiti@2.7.0)(lightningcss@1.32.0)(postcss-less@6.0.0(postcss@8.4.31))(postcss-scss@4.0.9(postcss@8.4.31))(prettier@3.10.1)(rc-field-form@2.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.69.2)(sass@1.54.0)(styled-jsx@5.1.7(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1))(supports-color@10.2.2)(type-fest@4.41.0)(typescript@5.9.3)(webpack@5.99.6(@swc/core@1.9.2(@swc/helpers@0.5.23))(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.32.0)(postcss@8.4.31))(yaml@2.9.1)
+      antd:
+        specifier: ^6.7.2
+        version: 6.7.2(date-fns@2.30.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      ramda:
+        specifier: ^0.32.0
+        version: 0.32.0
       react:
         specifier: '>=18.0.0'
         version: 19.3.1
@@ -417,6 +432,7 @@ packages:
 
   '@arcgis/core@5.2.11':
     resolution: {integrity: sha512-Ey3/W47nZpx2JgvLgpuR3ipNNLM2+Af7uADfpdve8Anzjl3Af1rqAM32ptbTynP8iCIaI098Pj+PfLV/sm7/Xg==}
+    deprecated: This version is no longer supported. Upgrade to @latest
 
   '@arcgis/lumina-toolkit@5.2.11':
     resolution: {integrity: sha512-xVMmq4wtXvxjF59JG2wWdiLikuRk/Z1xBP4LboKcnTZvm37S5rBUxGXaDlnRI5/24oVJhYqavHkfdZSdixHFwA==}
@@ -435,6 +451,7 @@ packages:
 
   '@arcgis/map-components@5.2.11':
     resolution: {integrity: sha512-CzLKlJBcmsAdMaLsKDLCJDb2xoJ9UOJ9fM2jgLVcZW8FveqF46xML5zckSWfDMalwnPgAbJ3E8t5KCnMyBkxIg==}
+    deprecated: This version is no longer supported. Upgrade to @latest
     peerDependencies:
       '@arcgis/core': 5.2.11
       '@esri/calcite-components': ^5.2.2
@@ -12078,7 +12095,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rc-component/picker@1.17.0(dayjs@1.11.21)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rc-component/picker@1.17.0(date-fns@2.30.0)(dayjs@1.11.21)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@rc-component/overflow': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/resize-observer': 1.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -12088,6 +12105,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
+      date-fns: 2.30.0
       dayjs: 1.11.21
       luxon: 3.7.2
       moment: 2.30.1
@@ -14853,7 +14871,7 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       scroll-into-view-if-needed: 2.2.31
 
-  antd@6.7.2(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  antd@6.7.2(date-fns@2.30.0)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@ant-design/colors': 8.0.1
       '@ant-design/cssinjs': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -14880,7 +14898,7 @@ snapshots:
       '@rc-component/mutate-observer': 2.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/notification': 2.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/pagination': 1.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rc-component/picker': 1.17.0(dayjs@1.11.21)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rc-component/picker': 1.17.0(date-fns@2.30.0)(dayjs@1.11.21)(luxon@3.7.2)(moment@2.30.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/progress': 1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/qrcode': 2.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/rate': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
