@@ -7,13 +7,12 @@
     "./*": "./src/*/index.jsx"
   },
   "files": [
-    "src"
+    "dist"
   ],
   "scripts": {
     "build": "father build",
     "build:watch": "father dev",
-    "doctor": "father doctor",
-    "prepublishOnly": "father doctor && npm run build"
+    "doctor": "father doctor"
   },
   "peerDependencies": {
     "@ant-design/icons": "^6.3.4",
@@ -25,11 +24,9 @@
   "devDependencies": {
     "father": "^4.6.44"
   },
-  "publishConfig": {
-    "access": "public"
-  },
   "authors": [],
   "dependencies": {
     "clsx": "^2.1.1"
-  }
+  },
+  "private": true
 }

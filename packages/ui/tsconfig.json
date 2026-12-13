@@ -8,7 +8,7 @@
       "@chu/ui/*": ["src/*", "*"]
     },
     "strict": true,
-    "declaration": true,
+    "declaration": false,
     "esModuleInterop": true,
     "skipLibCheck": true
   },
