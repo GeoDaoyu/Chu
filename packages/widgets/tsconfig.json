@@ -8,7 +8,7 @@
       "@chu/widgets/*": ["src/*", "*"]
     },
     "strict": true,
-    "declaration": true,
+    "declaration": false,
     "esModuleInterop": true,
     "skipLibCheck": true
   },
