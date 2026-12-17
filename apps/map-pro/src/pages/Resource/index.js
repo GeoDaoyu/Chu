@@ -1,9 +1,9 @@
 import getLayerInfo from '@/utils/getLayerInfo';
-import useViewStore from '@chu/store/useViewStore';
-import Panel from '@chu/ui/Panel';
-import LayerList from '@chu/widgets/LayerList';
-import LayerTree, { withActions, withSearch } from '@chu/widgets/LayerTree';
-import Legend from '@chu/widgets/Legend';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
+import Panel from '@geodaoyu/chu-ui/Panel';
+import LayerList from '@geodaoyu/chu-widgets/LayerList';
+import LayerTree, { withActions, withSearch } from '@geodaoyu/chu-widgets/LayerTree';
+import Legend from '@geodaoyu/chu-widgets/Legend';
 import { Flex } from 'antd';
 import { compose } from 'ramda';
 import { useEffect, useState } from 'react';

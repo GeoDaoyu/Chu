@@ -2,9 +2,9 @@
   "compilerOptions": {
     "baseUrl": "../../",
     "paths": {
-      "@chu/widgets/*": ["packages/widgets/src/*"],
-      "@chu/ui/*": ["packages/ui/src/*"],
-      "@chu/store/*": ["packages/store/src/*"]
+      "@geodaoyu/chu-widgets/*": ["packages/widgets/src/*"],
+      "@geodaoyu/chu-ui/*": ["packages/ui/src/*"],
+      "@geodaoyu/chu-store/*": ["packages/store/src/*"]
     }
   }
 }

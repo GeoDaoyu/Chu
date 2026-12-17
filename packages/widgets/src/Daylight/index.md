@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Daylight from '@chu/widgets/Daylight';
+import Daylight from '@geodaoyu/chu-widgets/Daylight';
 
 const App = () => <Daylight />;
 export default App;

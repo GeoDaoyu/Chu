@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import ElevationProfile from '@chu/widgets/ElevationProfile';
+import ElevationProfile from '@geodaoyu/chu-widgets/ElevationProfile';
 
 const App = () => <ElevationProfile />;
 export default App;

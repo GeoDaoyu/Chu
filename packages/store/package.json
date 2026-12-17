@@ -1,5 +1,5 @@
 {
-  "name": "@chu/store",
+  "name": "@geodaoyu/chu-store",
   "version": "1.0.0",
   "description": "Chu Zustand stores",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@chu/lib": "workspace:*",
+    "@geodaoyu/chu-lib": "workspace:*",
     "@babel/runtime": "^7.29.2",
     "ramda": "^0.32.0",
     "zustand": "^5.1.0"

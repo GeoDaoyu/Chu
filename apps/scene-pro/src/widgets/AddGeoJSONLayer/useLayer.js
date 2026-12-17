@@ -1,5 +1,5 @@
 import { id } from './config.js';
-import { useLayerTreeStore } from '@chu/store';
+import { useLayerTreeStore } from '@geodaoyu/chu-store';
 
 export default () => {
   const { checkedKeys, setCheckedKeys } = useLayerTreeStore();

@@ -1,6 +1,6 @@
-import CoordinateConversion from '@chu/widgets/CoordinateConversion';
-import Sketch from '@chu/widgets/Sketch';
-import ZoomKeeper from '@chu/widgets/ZoomKeeper';
+import CoordinateConversion from '@geodaoyu/chu-widgets/CoordinateConversion';
+import Sketch from '@geodaoyu/chu-widgets/Sketch';
+import ZoomKeeper from '@geodaoyu/chu-widgets/ZoomKeeper';
 
 export default (props) => [
   {

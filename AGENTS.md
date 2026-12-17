@@ -33,11 +33,11 @@ apps/
   scene-pro/     # 3D SceneView app (UmiJS Max + ArcGIS SceneView)
   map-pro/       # 2D MapView app (UmiJS Max + ArcGIS MapView)
 packages/
-  lib/           # @chu/lib — Core utilities, business logic, layer helpers
-  store/         # @chu/store — Zustand stores (useViewStore, useLayerTreeStore)
-  middleware/    # @chu/middleware — Zustand middleware (log)
-  ui/            # @chu/ui — Shared UI components (Panel, Toolbar, FunctionList)
-  widgets/       # @chu/widgets — ArcGIS-based map widgets (wrappers + custom)
+  lib/           # @geodaoyu/chu-lib — Core utilities, business logic, layer helpers
+  store/         # @geodaoyu/chu-store — Zustand stores (useViewStore, useLayerTreeStore)
+  middleware/    # @geodaoyu/chu-middleware — Zustand middleware (log)
+  ui/            # @geodaoyu/chu-ui — Shared UI components (Panel, Toolbar, FunctionList)
+  widgets/       # @geodaoyu/chu-widgets — ArcGIS-based map widgets (wrappers + custom)
   cli/           # @geodaoyu/chu-cli — Project scaffolding CLI
 ```
 
@@ -49,9 +49,9 @@ packages/
 
 **Post-install**: After `pnpm install`, apps run `max setup` then copy ArcGIS assets from `node_modules/@arcgis/core/assets/` to `public/assets/` via `cpx`.
 
-**Package publishing**: `@chu/lib`, `@chu/store`, `@chu/middleware`, `@chu/ui`, and `@chu/widgets` are public packages. Do not mark them `private`; they ship only `dist` via `files`, expose it through `exports`, and build in `prepublishOnly`. Internal dependencies use `workspace:*`, which pnpm rewrites to real versions on publish. Build them (`pnpm build:packages`) before publishing.
+**Package publishing**: `@geodaoyu/chu-lib`, `@geodaoyu/chu-store`, `@geodaoyu/chu-middleware`, `@geodaoyu/chu-ui`, and `@geodaoyu/chu-widgets` are public packages. Do not mark them `private`; they ship only `dist` via `files`, expose it through `exports`, and build in `prepublishOnly`. Internal dependencies use `workspace:*`, which pnpm rewrites to real versions on publish. Build them (`pnpm build:packages`) before publishing.
 
-**Package CSS**: `@chu/ui` and `@chu/widgets` use Less + CSS Modules. Umi only enables CSS Modules for imports that carry a `?modules` query, so their `.fatherrc.ts` adds the query to compiled CSS imports. Keep that Babel plugin when changing package build config.
+**Package CSS**: `@geodaoyu/chu-ui` and `@geodaoyu/chu-widgets` use Less + CSS Modules. Umi only enables CSS Modules for imports that carry a `?modules` query, so their `.fatherrc.ts` adds the query to compiled CSS imports. Keep that Babel plugin when changing package build config.
 
 **Conventional commits** are enforced via commitlint (Angular convention). Types: feat, fix, docs, style, refactor, perf, test, chore, deps.
 

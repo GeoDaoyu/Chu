@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Weather from '@chu/widgets/Weather';
+import Weather from '@geodaoyu/chu-widgets/Weather';
 
 const App = () => <Weather view={view} />;
 export default App;

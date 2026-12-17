@@ -1,5 +1,5 @@
 import '@arcgis/map-components/components/arcgis-daylight';
-import useViewStore from '@chu/store/useViewStore';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
 import { useEffect } from 'react';
 
 const Widget = () => {

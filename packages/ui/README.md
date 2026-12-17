@@ -1,11 +1,11 @@
-# @chu/ui
+# @geodaoyu/chu-ui
 
 Chu 的通用 React 组件库，使用 Less + CSS Modules。
 
 ## Usage
 
 ```js
-import Panel from '@chu/ui/Panel';
+import Panel from '@geodaoyu/chu-ui/Panel';
 ```
 
 ## Development

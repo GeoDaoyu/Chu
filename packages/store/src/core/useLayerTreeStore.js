@@ -1,7 +1,13 @@
 import { create } from 'zustand';
 import { subscribeWithSelector } from 'zustand/middleware';
 import { difference, union } from 'ramda';
-import { addLayer, getDefaultCheckedKeys, getLayerInfo, hasLayer, removeLayer } from '@chu/lib';
+import {
+  addLayer,
+  getDefaultCheckedKeys,
+  getLayerInfo,
+  hasLayer,
+  removeLayer,
+} from '@geodaoyu/chu-lib';
 import useViewStore from './useViewStore';
 
 const defaultLayerControl = {

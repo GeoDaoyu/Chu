@@ -2,8 +2,8 @@ import esriConfig from '@arcgis/core/config.js';
 import { watch } from '@arcgis/core/core/reactiveUtils.js';
 import Map from '@arcgis/core/Map';
 import SceneView from '@arcgis/core/views/SceneView';
-import { createTianDiTuBasemap, isTianDiTuConfigured } from '@chu/lib';
-import useViewStore from '@chu/store/useViewStore';
+import { createTianDiTuBasemap, isTianDiTuConfigured } from '@geodaoyu/chu-lib';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
 import { useEffect, useRef } from 'react';
 import styles from './index.less';
 

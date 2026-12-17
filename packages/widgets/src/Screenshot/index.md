@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Screenshot from '@chu/widgets/Screenshot';
+import Screenshot from '@geodaoyu/chu-widgets/Screenshot';
 
 const App = () => <Screenshot view={view} />;
 export default App;

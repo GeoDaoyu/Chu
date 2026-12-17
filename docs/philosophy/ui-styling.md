@@ -1,6 +1,6 @@
 # UI 组件样式
 
-`@chu/ui` 的每个组件都接受 `className` 和 `style`。约定是：
+`@geodaoyu/chu-ui` 的每个组件都接受 `className` 和 `style`。约定是：
 
 - `className` / `style` 落在组件的**主节点**上（用户看到的那个块）；
 - 组件内部的块（列表、行、提示条）用 `classNames` 的具名键；
@@ -81,4 +81,4 @@ FloatButton.Group 的封装：
 
 ## 依赖
 
-`clsx` 是 `@chu/ui` 的运行时依赖，负责合并类名。
+`clsx` 是 `@geodaoyu/chu-ui` 的运行时依赖，负责合并类名。

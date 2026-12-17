@@ -2,7 +2,7 @@ import { PlayCircleOutlined } from '@ant-design/icons';
 import Extent from '@arcgis/core/geometry/Extent';
 import ExtentAndRotationGeoreference from '@arcgis/core/layers/support/ExtentAndRotationGeoreference';
 import VideoElement from '@arcgis/core/layers/support/VideoElement';
-import MediaMixin from '@chu/widgets/MediaMixin';
+import MediaMixin from '@geodaoyu/chu-widgets/MediaMixin';
 
 const element = new VideoElement({
   video:

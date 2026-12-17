@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Sketch from '@chu/widgets/Sketch';
+import Sketch from '@geodaoyu/chu-widgets/Sketch';
 
 const App = () => <Sketch />;
 export default App;

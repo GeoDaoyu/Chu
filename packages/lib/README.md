@@ -1,11 +1,11 @@
-# @chu/lib
+# @geodaoyu/chu-lib
 
 Chu 核心能力库，提供图层操作、图层树数据与天地图底图等基础能力。
 
 ## 安装
 
 ```bash
-pnpm add @chu/lib @arcgis/core
+pnpm add @geodaoyu/chu-lib @arcgis/core
 ```
 
 `@arcgis/core` 是 peer dependency，由宿主应用提供。
@@ -20,7 +20,7 @@ import {
   goToFullExtent,
   hasLayer,
   removeLayer,
-} from '@chu/lib';
+} from '@geodaoyu/chu-lib';
 ```
 
 主要导出：

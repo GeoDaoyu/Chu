@@ -1,4 +1,4 @@
-import defaultUseLayerTreeStore from '@chu/store/useLayerTreeStore';
+import defaultUseLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 import { Tree } from 'antd';
 
 const LayerTree = ({ treeData, useStore, ...rest }) => {

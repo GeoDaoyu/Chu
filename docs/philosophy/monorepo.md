@@ -38,7 +38,7 @@ Chu
 
 ```bash
 pnpm build:packages
-pnpm --filter @chu/lib publish
+pnpm --filter @geodaoyu/chu-lib publish
 ```
 
 ## 应用目录

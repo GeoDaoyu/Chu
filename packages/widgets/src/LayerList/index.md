@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import { LayerList } from '@chu/map-components';
+import LayerList from '@geodaoyu/chu-widgets/LayerList';
 
 const App = () => <LayerList />;
 export default App;

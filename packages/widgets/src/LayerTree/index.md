@@ -3,7 +3,7 @@
 ## Usage:
 
 ```jsx
-import { LayerTree } from '@chu/widgets';
+import LayerTree from '@geodaoyu/chu-widgets/LayerTree';
 
 const App = () => <LayerTree treeData={treeData} getLayerInfo={getLayerInfo(treeData)} />;
 export default App;
@@ -19,7 +19,7 @@ export default App;
 ### withSearch
 
 ```jsx
-import { LayerTree, withSearch } from '@chu/widgets';
+import LayerTree, { withSearch } from '@geodaoyu/chu-widgets/LayerTree';
 
 const Tree = withSearch(LayerTree);
 const App = () => <Tree treeData={treeData} getLayerInfo={getLayerInfo(treeData)} />;
@@ -70,7 +70,7 @@ export function getLayerInfoByCode(layercode) {
 ### withActions
 
 ```jsx
-import { LayerTree, withActions } from '@chu/widgets';
+import LayerTree, { withActions } from '@geodaoyu/chu-widgets/LayerTree';
 import { Dropdown, message } from 'antd';
 import { MoreOutlined, HeartOutlined, DeleteOutlined } from '@ant-design/icons';
 

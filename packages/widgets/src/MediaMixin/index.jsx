@@ -1,5 +1,5 @@
 import MediaLayer from '@arcgis/core/layers/MediaLayer';
-import useViewStore from '@chu/store/useViewStore';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
 import { Button, Flex } from 'antd';
 import { useEffect, useRef } from 'react';
 

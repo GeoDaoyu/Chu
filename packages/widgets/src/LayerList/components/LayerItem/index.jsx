@@ -1,10 +1,10 @@
 import { Flex, Space, Tooltip, Slider, Typography } from 'antd';
 import styles from './index.less';
-import { useViewStore } from '@chu/store';
+import { useViewStore } from '@geodaoyu/chu-store';
 import { useDrag, useDrop } from 'react-dnd';
 import { useState } from 'react';
-import useLayerTreeStore from '@chu/store/useLayerTreeStore';
-import { goToFullExtent } from '@chu/lib';
+import useLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
+import { goToFullExtent } from '@geodaoyu/chu-lib';
 import {
   EyeInvisibleOutlined,
   EyeOutlined,

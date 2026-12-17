@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Legend from '@chu/widgets/Legend';
+import Legend from '@geodaoyu/chu-widgets/Legend';
 
 const App = () => <Legend />;
 export default App;

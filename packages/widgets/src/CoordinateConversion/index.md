@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import CoordinateConversion from '@chu/widgets/CoordinateConversion';
+import CoordinateConversion from '@geodaoyu/chu-widgets/CoordinateConversion';
 
 const App = () => <CoordinateConversion view={view} />;
 export default App;

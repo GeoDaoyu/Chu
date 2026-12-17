@@ -1,11 +1,11 @@
-# @chu/widgets
+# @geodaoyu/chu-widgets
 
 Chu 的地图微件库，使用 Less + CSS Modules。
 
 ## Usage
 
 ```js
-import LayerTree from '@chu/widgets/LayerTree';
+import LayerTree from '@geodaoyu/chu-widgets/LayerTree';
 ```
 
 ## Development

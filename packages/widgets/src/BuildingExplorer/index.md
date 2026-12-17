@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import BuildingExplorer from '@chu/widgets/BuildingExplorer';
+import BuildingExplorer from '@geodaoyu/chu-widgets/BuildingExplorer';
 
 const App = () => <BuildingExplorer />;
 export default App;

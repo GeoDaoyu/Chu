@@ -2,7 +2,7 @@ import LayerItem from './components/LayerItem';
 import { useEffect, useState, useCallback } from 'react';
 import { watch } from '@arcgis/core/core/reactiveUtils.js';
 import styles from './index.less';
-import { useViewStore } from '@chu/store';
+import { useViewStore } from '@geodaoyu/chu-store';
 import { Empty } from 'antd';
 import { DndProvider } from 'react-dnd';
 import { HTML5Backend } from 'react-dnd-html5-backend';

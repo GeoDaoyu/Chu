@@ -1,18 +1,18 @@
-# @chu/store
+# @geodaoyu/chu-store
 
 Chu 的 Zustand 状态仓库。
 
 ## 使用
 
 ```js
-import useViewStore from '@chu/store/useViewStore';
-import useLayerTreeStore from '@chu/store/useLayerTreeStore';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
+import useLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 ```
 
 包根入口还导出了 `createLayerTreeStore` 与 `withMiddlewares`：
 
 ```js
-import { createLayerTreeStore, withMiddlewares } from '@chu/store';
+import { createLayerTreeStore, withMiddlewares } from '@geodaoyu/chu-store';
 ```
 
 ## 开发

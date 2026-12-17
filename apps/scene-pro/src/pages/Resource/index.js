@@ -1,6 +1,6 @@
-import Panel from '@chu/ui/Panel';
-import LayerTree, { withSearch, withActions } from '@chu/widgets/LayerTree';
-import useLayerTreeStore from '@chu/store/useLayerTreeStore';
+import Panel from '@geodaoyu/chu-ui/Panel';
+import LayerTree, { withSearch, withActions } from '@geodaoyu/chu-widgets/LayerTree';
+import useLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 import { Flex, message } from 'antd';
 import { compose } from 'ramda';
 import styles from './index.less';

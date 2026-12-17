@@ -1,5 +1,5 @@
-import LayerList from '@chu/widgets/LayerList';
-import Legend from '@chu/widgets/Legend';
+import LayerList from '@geodaoyu/chu-widgets/LayerList';
+import Legend from '@geodaoyu/chu-widgets/Legend';
 import AddGeoJSONLayer from '@/widgets/AddGeoJSONLayer';
 
 export default [

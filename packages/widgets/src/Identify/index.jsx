@@ -1,5 +1,5 @@
 import { Typography, Flex } from 'antd';
-import { useViewStore } from '@chu/store';
+import { useViewStore } from '@geodaoyu/chu-store';
 import { useEffect, useRef } from 'react';
 import { watch } from '@arcgis/core/core/reactiveUtils.js';
 import { identify } from '@arcgis/core/rest/identify.js';

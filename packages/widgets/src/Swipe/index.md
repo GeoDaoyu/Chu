@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Swipe from '@chu/widgets/Swipe';
+import Swipe from '@geodaoyu/chu-widgets/Swipe';
 
 const App = () => <Swipe />;
 export default App;

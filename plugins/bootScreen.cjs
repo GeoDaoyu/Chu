@@ -3,7 +3,7 @@
  *
  * Umi 4 已经没有 document.ejs 了，这里用 modifyHTML 把一段不依赖 JS 的 loading 注入 index.html：
  * 它在 umi.js 下载、React 挂载这段时间里先把画面撑住，避免白屏被当成“页面坏了”。
- * React 挂载后由 app.jsx 里的 BootScreenCleanup 移除，后续状态交给 @chu/ui 的 LoadingScreen。
+ * React 挂载后由 app.jsx 里的 BootScreenCleanup 移除，后续状态交给 @geodaoyu/chu-ui 的 LoadingScreen。
  *
  * 用 .cjs 是因为根 package.json 是 "type": "module"，CJS 的 require 才能直接加载这个插件。
  */

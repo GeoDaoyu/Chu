@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import BasemapToggle from '@chu/widgets/BasemapToggle';
+import BasemapToggle from '@geodaoyu/chu-widgets/BasemapToggle';
 
 const App = () => <BasemapToggle />;
 export default App;

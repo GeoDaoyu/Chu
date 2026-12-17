@@ -5,7 +5,7 @@
 `name`属性必须传递，会用作`key`。
 
 ```jsx
-import Toolbar from '@chu/ui/Toolbar';
+import Toolbar from '@geodaoyu/chu-ui/Toolbar';
 import { PlusOutlined, MinusOutlined } from '@ant-design/icons';
 import ZoomVM from '@arcgis/core/widgets/Zoom/ZoomViewModel.js';
 

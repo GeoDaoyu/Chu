@@ -1,7 +1,7 @@
 import { LineOutlined, BorderOutlined } from '@ant-design/icons';
-import DistanceMeasurement2D from '@chu/widgets/DistanceMeasurement2D';
-import AreaMeasurement2D from '@chu/widgets/AreaMeasurement2D';
-import Swipe from '@chu/widgets/Swipe';
+import DistanceMeasurement2D from '@geodaoyu/chu-widgets/DistanceMeasurement2D';
+import AreaMeasurement2D from '@geodaoyu/chu-widgets/AreaMeasurement2D';
+import Swipe from '@geodaoyu/chu-widgets/Swipe';
 
 const dataSource = [
   {

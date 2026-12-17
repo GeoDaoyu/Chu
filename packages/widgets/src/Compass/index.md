@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import Compass from '@chu/widgets/Compass';
+import Compass from '@geodaoyu/chu-widgets/Compass';
 
 const App = () => <Compass />;
 export default App;

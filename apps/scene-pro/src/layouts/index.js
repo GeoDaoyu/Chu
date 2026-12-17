@@ -1,11 +1,11 @@
-import useViewStore from '@chu/store/useViewStore';
-import LoadingScreen from '@chu/ui/LoadingScreen';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
+import LoadingScreen from '@geodaoyu/chu-ui/LoadingScreen';
 import { Layout } from 'antd';
 import { Outlet } from 'umi';
 import RouteMenu from '@/components/RouteMenu';
 import User from '@/components/User';
 import Map from '@/widgets/Map';
-import BasemapToggle from '@chu/widgets/BasemapToggle';
+import BasemapToggle from '@geodaoyu/chu-widgets/BasemapToggle';
 import BaseHeader from './components/BaseHeader';
 import styles from './index.less';
 

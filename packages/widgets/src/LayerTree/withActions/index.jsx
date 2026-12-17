@@ -1,6 +1,6 @@
 import { GlobalOutlined } from '@ant-design/icons';
-import { goToFullExtent } from '@chu/lib';
-import useViewStore from '@chu/store/useViewStore';
+import { goToFullExtent } from '@geodaoyu/chu-lib';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
 import { Space } from 'antd';
 import { useMemo } from 'react';
 import DropMenu from './DropMenu';

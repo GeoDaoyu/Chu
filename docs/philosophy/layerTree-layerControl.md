@@ -107,7 +107,7 @@ sequenceDiagram
     participant LT as LayerTree 组件
     participant Store as useLayerTreeStore
     participant Sub as subscribe 回调
-    participant Lib as @chu/lib
+    participant Lib as @geodaoyu/chu-lib
     participant View as ArcGIS View
 
     User->>Tree: 勾选 / 取消勾选节点
@@ -146,7 +146,7 @@ sequenceDiagram
     participant API as 后台接口
     participant Store as useLayerTreeStore
     participant Sub as subscribe 回调
-    participant Lib as @chu/lib
+    participant Lib as @geodaoyu/chu-lib
     participant View as ArcGIS View
 
     Map->>API: fetch /Chu/api/v1/layerTree.json
@@ -178,7 +178,13 @@ store 管理 `checkedKeys` 和 `treeData` 状态，通过 `subscribeWithSelector
 import { create } from 'zustand';
 import { subscribeWithSelector } from 'zustand/middleware';
 import { difference, union } from 'ramda';
-import { addLayer, getDefaultCheckedKeys, getLayerInfo, hasLayer, removeLayer } from '@chu/lib';
+import {
+  addLayer,
+  getDefaultCheckedKeys,
+  getLayerInfo,
+  hasLayer,
+  removeLayer,
+} from '@geodaoyu/chu-lib';
 import useViewStore from './useViewStore';
 
 const defaultLayerControl = {
@@ -391,7 +397,7 @@ export const getDefaultCheckedKeys = (treeData) => {
 `LayerTree.jsx`：
 
 ```javascript
-import defaultUseLayerTreeStore from '@chu/store/useLayerTreeStore';
+import defaultUseLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 import { Tree } from 'antd';
 
 const LayerTree = ({ treeData, useStore, ...rest }) => {
@@ -529,8 +535,8 @@ export default withSearch;
 
 ```javascript
 import { GlobalOutlined } from '@ant-design/icons';
-import { goToFullExtent } from '@chu/lib';
-import useViewStore from '@chu/store/useViewStore';
+import { goToFullExtent } from '@geodaoyu/chu-lib';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
 import { Space } from 'antd';
 import { useMemo } from 'react';
 import DropMenu from './DropMenu';
@@ -601,7 +607,7 @@ export default DropMenu;
 通过 `compose` 来组合，生成一个既有查询也有操作的 `LayerTree`：
 
 ```javascript
-import LayerTree, { withSearch, withActions } from '@chu/widgets/LayerTree';
+import LayerTree, { withSearch, withActions } from '@geodaoyu/chu-widgets/LayerTree';
 import { compose } from 'ramda';
 
 const EnhancedLayerTree = compose(withSearch, withActions)(LayerTree);
@@ -615,8 +621,8 @@ const EnhancedLayerTree = compose(withSearch, withActions)(LayerTree);
 
 ```javascript
 import esriConfig from '@arcgis/core/config.js';
-import useViewStore from '@chu/store/useViewStore';
-import useLayerTreeStore from '@chu/store/useLayerTreeStore';
+import useViewStore from '@geodaoyu/chu-store/useViewStore';
+import useLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 import SceneView from '@arcgis/core/views/SceneView';
 import Map from '@arcgis/core/Map';
 import { useEffect, useRef } from 'react';
@@ -662,9 +668,9 @@ export default MapComponent;
 `apps/scene-pro/src/pages/Resource/index.js`：
 
 ```javascript
-import Panel from '@chu/ui/Panel';
-import LayerTree, { withSearch, withActions } from '@chu/widgets/LayerTree';
-import useLayerTreeStore from '@chu/store/useLayerTreeStore';
+import Panel from '@geodaoyu/chu-ui/Panel';
+import LayerTree, { withSearch, withActions } from '@geodaoyu/chu-widgets/LayerTree';
+import useLayerTreeStore from '@geodaoyu/chu-store/useLayerTreeStore';
 import { Flex, message } from 'antd';
 import { compose } from 'ramda';
 import styles from './index.less';
@@ -848,8 +854,8 @@ const data = [
 `createLayerTreeStore()` 每次调用都返回一个已装配好订阅的独立 store：
 
 ```javascript
-import { createLayerTreeStore } from '@chu/store';
-import LayerTree, { withSearch, withActions } from '@chu/widgets/LayerTree';
+import { createLayerTreeStore } from '@geodaoyu/chu-store';
+import LayerTree, { withSearch, withActions } from '@geodaoyu/chu-widgets/LayerTree';
 import { compose } from 'ramda';
 import { useMemo } from 'react';
 
@@ -881,8 +887,8 @@ const MultiTreePage = () => {
 当默认的单 key 单图层行为不满足需求时（例如勾选一个 key 需要同时加载多个关联图层），传入自定义的 `layerControl` 即可：
 
 ```javascript
-import { createLayerTreeStore } from '@chu/store';
-import { addLayer, hasLayer, getLayerInfo } from '@chu/lib';
+import { createLayerTreeStore } from '@geodaoyu/chu-store';
+import { addLayer, hasLayer, getLayerInfo } from '@geodaoyu/chu-lib';
 
 // 自定义：勾选一个 key 同时加载其关联的二维/三维图层
 const multiLayerControl = {

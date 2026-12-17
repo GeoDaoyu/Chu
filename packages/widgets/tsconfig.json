@@ -4,8 +4,8 @@
     "baseUrl": "./",
     "paths": {
       "@@/*": [".dumi/tmp/*"],
-      "@chu/widgets": ["src"],
-      "@chu/widgets/*": ["src/*", "*"]
+      "@geodaoyu/chu-widgets": ["src"],
+      "@geodaoyu/chu-widgets/*": ["src/*", "*"]
     },
     "strict": true,
     "declaration": false,

@@ -8,14 +8,14 @@ import {
   BorderVerticleOutlined,
   PicLeftOutlined,
 } from '@ant-design/icons';
-import Daylight from '@chu/widgets/Daylight';
-import LineOfSight from '@chu/widgets/LineOfSight';
-import ElevationProfile from '@chu/widgets/ElevationProfile';
-import DirectLineMeasurement3D from '@chu/widgets/DirectLineMeasurement3D';
-import AreaMeasurement3D from '@chu/widgets/AreaMeasurement3D';
-import Slice from '@chu/widgets/Slice';
-import BuildingExplorer from '@chu/widgets/BuildingExplorer';
-import Viewshed from '@chu/widgets/Viewshed';
+import Daylight from '@geodaoyu/chu-widgets/Daylight';
+import LineOfSight from '@geodaoyu/chu-widgets/LineOfSight';
+import ElevationProfile from '@geodaoyu/chu-widgets/ElevationProfile';
+import DirectLineMeasurement3D from '@geodaoyu/chu-widgets/DirectLineMeasurement3D';
+import AreaMeasurement3D from '@geodaoyu/chu-widgets/AreaMeasurement3D';
+import Slice from '@geodaoyu/chu-widgets/Slice';
+import BuildingExplorer from '@geodaoyu/chu-widgets/BuildingExplorer';
+import Viewshed from '@geodaoyu/chu-widgets/Viewshed';
 
 const dataSource = [
   {

@@ -1,5 +1,5 @@
 {
-  "name": "@chu/widgets",
+  "name": "@geodaoyu/chu-widgets",
   "version": "0.0.1",
   "description": "A react component library",
   "license": "MIT",
@@ -31,8 +31,8 @@
     "react-dom": ">=18.0.0"
   },
   "dependencies": {
-    "@chu/lib": "workspace:*",
-    "@chu/store": "workspace:*",
+    "@geodaoyu/chu-lib": "workspace:*",
+    "@geodaoyu/chu-store": "workspace:*",
     "@babel/runtime": "^7.29.2",
     "ramda": "^0.32.0",
     "react-dnd": "^16.0.1",

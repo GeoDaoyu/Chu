@@ -3,7 +3,7 @@
 Usage:
 
 ```jsx
-import ScaleBar from '@chu/widgets/ScaleBar';
+import ScaleBar from '@geodaoyu/chu-widgets/ScaleBar';
 
 const App = () => <ScaleBar />;
 export default App;
