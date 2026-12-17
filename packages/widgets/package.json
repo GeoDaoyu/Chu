@@ -3,16 +3,23 @@
   "version": "0.0.1",
   "description": "A react component library",
   "license": "MIT",
+  "type": "module",
   "exports": {
-    "./*": "./src/*/index.jsx"
+    "./*": "./dist/*/index.js",
+    "./package.json": "./package.json"
   },
   "files": [
     "dist"
   ],
+  "sideEffects": [
+    "**/*.less",
+    "**/*.css"
+  ],
   "scripts": {
     "build": "father build",
     "build:watch": "father dev",
-    "doctor": "father doctor"
+    "doctor": "father doctor",
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "@ant-design/icons": "^6.3.4",
@@ -25,8 +32,8 @@
   },
   "dependencies": {
     "@chu/lib": "workspace:*",
-    "@chu/middleware": "workspace:*",
     "@chu/store": "workspace:*",
+    "@babel/runtime": "^7.29.2",
     "ramda": "^0.32.0",
     "react-dnd": "^16.0.1",
     "react-dnd-html5-backend": "^16.0.1"
@@ -35,5 +42,7 @@
     "father": "^4.6.44"
   },
   "authors": [],
-  "private": true
+  "publishConfig": {
+    "access": "public"
+  }
 }

@@ -1,14 +1,35 @@
 {
   "name": "@chu/lib",
   "version": "1.0.0",
-  "main": "./src/index.js",
+  "description": "Chu 核心能力库",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
   "module": "./dist/index.js",
-  "types": "./index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
   "files": [
-    "dist",
-    "index.d.ts"
+    "dist"
   ],
-  "scripts": {},
-  "dependencies": {},
-  "devDependencies": {}
+  "scripts": {
+    "build": "father build",
+    "build:watch": "father dev",
+    "doctor": "father doctor",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@arcgis/core": "^5.2.11"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.29.2",
+    "ramda": "^0.32.0"
+  },
+  "devDependencies": {
+    "father": "^4.6.44"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

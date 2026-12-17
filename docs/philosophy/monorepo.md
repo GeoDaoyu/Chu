@@ -4,7 +4,7 @@
 
 项目应用模板放到apps文件夹中，比如cim-map、uam-map、smart-mapping-map，xxx-map是通过umi max搭建的，有自己的配置、依赖和源代码。
 
-组件库、工具库、脚手架等放到packages文件夹中。ui、widgets是通过dumi搭建的，有配置、文档、依赖和源代码。
+组件库、工具库、脚手架等放到 packages 文件夹中。ui、widgets 等共享包基于 father 构建到各自的 `dist`，作为 npm 包发布。
 
 仓库根目录有README、依赖、文档等，通过pnpm-workspace来管理公共依赖。
 
@@ -13,22 +13,32 @@ Chu
 ├─ apps
 │  ├─ map-pro
 │  └─ scene-pro
-│     ├─ .umirc.ts
-│     ├─ package.json
+│     ├─ config
 │     └─ src
 ├─ packages
-│  ├─ cli
-│  ├─ widgets
 │  ├─ lib
-│  └─ ui
-│     ├─ .dumirc.ts
-│     ├─ docs
-│     ├─ package.json
-│     └─ src
+│  ├─ store
+│  ├─ middleware
+│  ├─ ui
+│  ├─ widgets
+│  └─ cli
 ├─ docs
 ├─ README.md
 ├─ package.json
 └─ pnpm-workspace.yaml
+```
+
+## 共享包
+
+`packages/` 下的共享包是可发布的 npm 包：源码在 `src`，`father` 构建产物在 `dist`，`package.json` 的 `exports` 指向 `dist`，`files` 只包含 `dist`。
+
+应用通过 pnpm workspace 引用共享包，运行时解析的是 `dist` 里的构建产物。因此构建或启动应用前需要先构建共享包：根目录的 `pnpm start`、`pnpm build`、`pnpm build:map` 会自动执行 `pnpm build:packages`。开发共享包时可在另一个终端运行 `pnpm dev:packages` 监听构建。
+
+发布共享包时先确认版本号，再构建并发布，例如：
+
+```bash
+pnpm build:packages
+pnpm --filter @chu/lib publish
 ```
 
 ## 应用目录

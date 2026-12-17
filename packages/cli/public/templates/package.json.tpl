@@ -1,13 +1,16 @@
 {
   "name": "{{{ name }}}",
+  "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm --filter ./apps/{{{ app }}} build",
+    "build": "pnpm build:packages && pnpm --filter ./apps/{{{ app }}} build",
+    "build:packages": "pnpm -r --filter \"./packages/*\" run build",
     "ci:eslint": "eslint -f json src -o ./.ci/eslint.json",
+    "dev:packages": "pnpm -r --parallel --filter \"./packages/*\" --if-present run build:watch",
     "lint": "eslint . && stylelint --allow-empty-input \"**/*.{css,less,scss}\"",
     "lint:fix": "prettier --write . && eslint --fix . && stylelint --allow-empty-input --fix \"**/*.{css,less,scss}\"",
     "prepare": "husky",
-    "start": "pnpm --filter ./apps/{{{ app }}} start"
+    "start": "pnpm build:packages && pnpm --filter ./apps/{{{ app }}} start"
   },
   "commitlint": {
     "extends": [

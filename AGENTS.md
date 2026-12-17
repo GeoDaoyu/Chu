@@ -10,19 +10,21 @@ Chu is a modern WebGIS framework using a pnpm Monorepo architecture. It consists
 
 ```bash
 # Development
-pnpm start              # Start scene-pro (3D) dev server
-pnpm start:map          # Start map-pro (2D) dev server
+pnpm start              # Build packages, then start scene-pro (3D) dev server
+pnpm start:map          # Build packages, then start map-pro (2D) dev server
+pnpm dev:packages       # Watch-build all packages (run alongside an app dev server)
 
 # Build
-pnpm build              # Build scene-pro
-pnpm build:map          # Build map-pro
+pnpm build              # Build all packages, then scene-pro
+pnpm build:map          # Build all packages, then map-pro
+pnpm build:packages     # Build all packages only
 
 # Linting & Formatting
 pnpm lint               # ESLint + Stylelint
 pnpm lint:fix           # Prettier + ESLint fix + Stylelint fix
 ```
 
-Packages use `father` for building and `dumi` for component documentation. Run `pnpm build` inside a package directory to build it, or `pnpm dev` for dumi doc preview.
+Packages are built with `father` (the CLI uses `tsup`) and publish built ESM from `dist`. Apps resolve workspace packages through their package `exports`, which point at `dist`, so packages must be built before running or building an app. The root scripts above handle this automatically; when iterating on package code, run `pnpm dev:packages` in a separate terminal. Run `pnpm build` inside a package directory to build just that package.
 
 ## Architecture
 
@@ -33,7 +35,7 @@ apps/
 packages/
   lib/           # @chu/lib — Core utilities, business logic, layer helpers
   store/         # @chu/store — Zustand stores (useViewStore, useLayerTreeStore)
-  middleware/    # @chu/middleware — Zustand middleware (layerControl, log)
+  middleware/    # @chu/middleware — Zustand middleware (log)
   ui/            # @chu/ui — Shared UI components (Panel, Toolbar, FunctionList)
   widgets/       # @chu/widgets — ArcGIS-based map widgets (wrappers + custom)
   cli/           # @geodaoyu/chu-cli — Project scaffolding CLI
@@ -41,11 +43,15 @@ packages/
 
 ## Key Patterns
 
-**State management** uses Zustand with a `withMiddlewares` helper (`packages/store/util/withMiddlewares.js`) that composes store middleware via Ramda's `compose`. The `useViewStore` holds the ArcGIS view instance; `useLayerTreeStore` holds layer tree data and checked keys.
+**State management** uses Zustand with a `withMiddlewares` helper (`packages/store/src/util/withMiddlewares.js`) that composes store middleware via Ramda's `compose`. The `useViewStore` holds the ArcGIS view instance; `useLayerTreeStore` holds layer tree data and checked keys.
 
 **Map initialization** happens in the app-level `src/widgets/Map/index.js`. It creates an ArcGIS `Map` + `SceneView` (or `MapView` for map-pro), sets `esriConfig.assetsPath` to `'./assets'`, and stores the view in Zustand via `initializeView(view)`. The view is also attached to the container DOM element (`ref.current.view = view`) for ArcGIS map-components usage.
 
 **Post-install**: After `pnpm install`, apps run `max setup` then copy ArcGIS assets from `node_modules/@arcgis/core/assets/` to `public/assets/` via `cpx`.
+
+**Package publishing**: `@chu/lib`, `@chu/store`, `@chu/middleware`, `@chu/ui`, and `@chu/widgets` are public packages. Do not mark them `private`; they ship only `dist` via `files`, expose it through `exports`, and build in `prepublishOnly`. Internal dependencies use `workspace:*`, which pnpm rewrites to real versions on publish. Build them (`pnpm build:packages`) before publishing.
+
+**Package CSS**: `@chu/ui` and `@chu/widgets` use Less + CSS Modules. Umi only enables CSS Modules for imports that carry a `?modules` query, so their `.fatherrc.ts` adds the query to compiled CSS imports. Keep that Babel plugin when changing package build config.
 
 **Conventional commits** are enforced via commitlint (Angular convention). Types: feat, fix, docs, style, refactor, perf, test, chore, deps.
 

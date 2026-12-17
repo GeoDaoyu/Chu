@@ -1,16 +1,31 @@
 {
   "name": "@chu/middleware",
   "version": "1.0.0",
-  "main": "./src/index.js",
+  "description": "Chu Zustand middleware",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
   "module": "./dist/index.js",
-  "types": "./index.d.ts",
-  "files": [
-    "dist",
-    "index.d.ts"
-  ],
-  "scripts": {},
-  "dependencies": {
-    "@chu/lib": "workspace:*"
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
   },
-  "devDependencies": {}
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "father build",
+    "build:watch": "father dev",
+    "doctor": "father doctor",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.29.2"
+  },
+  "devDependencies": {
+    "father": "^4.6.44"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }

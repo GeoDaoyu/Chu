@@ -23,11 +23,21 @@ pnpm install
 ## 3.运行项目
 
 ```bash
-# 运行应用
+# 构建共享包并运行应用
 pnpm start
 ```
 
-## 4.代码风格
+## 4.开发共享包
+
+`packages/` 下的共享包会构建到各自的 `dist`，应用通过包的 `exports` 引用构建产物。`pnpm start` 和 `pnpm build` 都会先构建共享包。
+
+监听共享包源码变更时，另开一个终端运行：
+
+```bash
+pnpm dev:packages
+```
+
+## 5.代码风格
 
 @antfu/eslint-config，可以执行lint指令检查
 
@@ -35,9 +45,9 @@ pnpm start
 pnpm run lint
 ```
 
-## 5.提交代码
+## 6.提交代码
 
-### 5.1.Commit 提交规范
+### 6.1.Commit 提交规范
 
 根据 [angular 规范](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit-message-format) 提交 commit，这样 history 看起来更加清晰。
 
@@ -55,7 +65,7 @@ pnpm run lint
 
 尽量用一句话清楚的描述这次提交做了什么，查看具体参考[文档](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)。
 
-### 5.2.提交 Pull Request
+### 6.2.提交 Pull Request
 
 如果你有仓库的开发者权限，而且希望贡献代码，那么你可以创建分支修改代码提交 PR，[@GeoDaoyu](https://github.com/GeoDaoyu) 会 review 代码合并到主干。
 

@@ -1,6 +1,7 @@
 {
   "name": "chu",
   "version": "1.0.0",
+  "private": true,
   "description": "A modern WebGIS framework built on UmiJS with Monorepo architecture.",
   "keywords": [
     "umi",
@@ -16,19 +17,21 @@
     "url": "git+https://github.com/GeoDaoyu/Chu.git"
   },
   "funding": "https://github.com/sponsors/GeoDaoyu",
-  "license": "ISC",
+  "license": "MIT",
   "author": "GeoDaoyu <geodaoyu@foxmail.cn>",
   "type": "module",
   "scripts": {
-    "build": "pnpm --filter ./apps/scene-pro build",
-    "build:prod": "pnpm --filter ./apps/scene-pro build:prod",
-    "build:map": "pnpm --filter ./apps/map-pro build",
+    "build": "pnpm build:packages && pnpm --filter ./apps/scene-pro build",
+    "build:packages": "pnpm -r --filter \"./packages/*\" run build",
+    "build:prod": "pnpm build:packages && pnpm --filter ./apps/scene-pro build:prod",
+    "build:map": "pnpm build:packages && pnpm --filter ./apps/map-pro build",
     "ci:eslint": "eslint -f json src -o ./.ci/eslint.json",
     "lint": "eslint . && stylelint --allow-empty-input \"**/*.{css,less,scss}\"",
     "lint:fix": "prettier --write . && eslint --fix . && stylelint --allow-empty-input --fix \"**/*.{css,less,scss}\"",
     "prepare": "husky",
-    "start": "pnpm --filter ./apps/scene-pro start",
-    "start:map": "pnpm --filter ./apps/map-pro start"
+    "start": "pnpm build:packages && pnpm --filter ./apps/scene-pro start",
+    "start:map": "pnpm build:packages && pnpm --filter ./apps/map-pro start",
+    "dev:packages": "pnpm -r --parallel --filter \"./packages/*\" --if-present run build:watch"
   },
   "commitlint": {
     "extends": [

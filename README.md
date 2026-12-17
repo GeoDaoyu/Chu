@@ -13,7 +13,7 @@
   <a href="./CONTRIBUTING.md">贡献</a>
 </p>
 
-Chu，中文发音为「啾」，是一个现代的WebGIS框架。总体使用Monorepo 架构构建，应用基于 [Umi](https://umijs.org/) 搭建，组件库基于 [dumi](https://d.umijs.org/) 搭建，地图引擎采用 [ArcGIS](https://developers.arcgis.com/javascript/latest/) 。旨在帮助开发者快速地搭建企业级GIS应用。
+Chu，中文发音为「啾」，是一个现代的WebGIS框架。总体使用 Monorepo 架构构建，应用基于 [Umi](https://umijs.org/) 搭建，共享包基于 [father](https://github.com/umijs/father) 构建，地图引擎采用 [ArcGIS](https://developers.arcgis.com/javascript/latest/) 。旨在帮助开发者快速地搭建企业级GIS应用。
 
 <p align="center">
   <img src="./docs/assets/screenshot-home.png" alt="Chu 首页" />
