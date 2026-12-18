@@ -1,15 +1,29 @@
 {
   "name": "@geodaoyu/chu-cli",
   "type": "module",
-  "version": "0.0.10",
-  "description": "cli",
+  "version": "0.0.11",
+  "description": "Scaffolding CLI for the Chu WebGIS framework",
   "author": "GeoDaoyu <geodaoyu@foxmail.cn>",
   "license": "MIT",
   "keywords": [
     "chu",
-    "cli"
+    "cli",
+    "scaffold",
+    "template",
+    "umi",
+    "webgis",
+    "arcgis"
   ],
-  "main": "src/index.js",
+  "homepage": "https://github.com/GeoDaoyu/Chu#readme",
+  "bugs": {
+    "url": "https://github.com/GeoDaoyu/Chu/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeoDaoyu/Chu.git",
+    "directory": "packages/cli"
+  },
+  "main": "./dist/index.cjs",
   "bin": {
     "chu-cli": "./dist/index.cjs"
   },

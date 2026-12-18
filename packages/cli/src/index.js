@@ -5,8 +5,12 @@ import { input, select } from '@inquirer/prompts';
 import chalk from 'chalk';
 import { program } from 'commander';
 import create from './create';
+import pkg from '../package.json' with { type: 'json' };
 
-program.name('chu-cli').description('cli for Chu').version('1.0.0');
+program
+  .name('chu-cli')
+  .description('Scaffolding CLI for the Chu WebGIS framework')
+  .version(pkg.version);
 
 const TEMPLATES = [
   {
