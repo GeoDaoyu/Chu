@@ -3,7 +3,7 @@
 功能列表组件
 
 示例中的 MediaMixin 和 Weather 从 `useViewStore` 读取视图。
-视频图层配置可参考 [scene-pro 的仿真特效页](../../../../apps/scene-pro/src/pages/Effect/config.js)。
+视频图层配置可参考 [scene-pro 的仿真特效页](@/apps/scene-pro/src/pages/Effect/config.js)。
 
 ```jsx
 import { DashboardOutlined, DatabaseOutlined, PlayCircleOutlined } from '@ant-design/icons';
